@@ -111,7 +111,7 @@
   },
   "dependencies": {
     "@types/emscripten": "^1.41.5",
-    "copc": "^0.0.8",
+    "copc": "^0.0.9",
     "laz-perf": "^0.0.7",
     "proj4": "^2.20.9"
   },
