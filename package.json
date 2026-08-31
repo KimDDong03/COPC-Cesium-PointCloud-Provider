@@ -125,7 +125,7 @@
     "typescript": "^5.9.3",
     "vite": "^7.2.7",
     "vite-plugin-cesium": "^1.2.23",
-    "vitest": "^4.1.9"
+    "vitest": "^4.1.11"
   },
   "allowScripts": {
     "esbuild@0.28.1": true
